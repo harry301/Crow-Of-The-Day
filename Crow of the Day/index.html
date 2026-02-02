@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crow of The Day</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #0f0f0f;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #eaeaea;
+        }
+
+        /* Sidebar */
+        .sidenav {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            width: 220px;
+            height: calc(100% - 90px);
+            background: linear-gradient(180deg, #2b2b2b, #1a1a1a);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.6);
+        }
+
+        .sidenav h2 {
+            margin-top: 0;
+            letter-spacing: 2px;
+            text-align: center;
+        }
+
+        .sidenav p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        /* Main content */
+        .main {
+            margin-left: 280px;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 48px;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+
+        .crow-card {
+            display: inline-block;
+            background-color: #1c1c1c;
+            padding: 25px;
+            border-radius: 25px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.7);
+        }
+
+        .crow-card img {
+            width: 450px;
+            max-width: 100%;
+            border-radius: 20px;
+            border: 3px solid #333;
+        }
+
+        .crow-card p {
+            margin-top: 15px;
+            font-size: 18px;
+            color: #ddd;
+        }
+
+        @media (max-width: 800px) {
+            .sidenav {
+                position: relative;
+                width: auto;
+                height: auto;
+                margin: 20px;
+            }
+
+            .main {
+                margin-left: 0;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidenav">
+        <h2>CROWS</h2>
+        <p>
+            A crow is a bird of the genus <b>Corvus</b>, or more broadly, a synonym
+            for all of Corvus. The word "crow" is used as part of the common name
+            of many species.
+        </p>
+        <p>
+            The related term "raven" is not scientifically defined, but usually
+            refers to larger Corvus species.
+        </p>
+        <p>
+            A group of crows is called a <b>murder</b>.
+        </p>
+    </div>
+
+    <div class="main">
+        <h1>CROW OF THE DAY</h1>
+        <div class="subtitle">Behold today’s magnificent corvid</div>
+
+        <div class="crow-card">
+            <img src="ExampleCrow.jpg" alt="Crow of the Day">
+            <p>(Example Description) A Crow looks out onto the world</p>
+        </div>
+    </div>
+
+    <script>
+/* This code goes ABOVE the main HTML Comment Box code!
+ replace the text in the single quotes below to customize labels.*/
+hcb_user = {
+    /* L10N */
+    comments_header : 'Comments',
+    name_label : 'Name',
+    content_label: 'What Do You Think Of Todays Crow?',
+    submit : 'Comment',
+    logout_link : '<img title="log out" src="https://www.htmlcommentbox.com/static/images/door_out.svg" alt="[logout]" class="hcb-icon hcb-door-out"/>',
+    admin_link : '<img src="https://www.htmlcommentbox.com/static/images/door_in.svg" alt="[login]" class="hcb-icon hcb-door-in"/>',
+    no_comments_msg: 'No one has commented yet. Be the first!',
+    add:'Add your comment',
+    again: 'Post another comment',
+    rss:'<img src="https://www.htmlcommentbox.com/static/images/feed.svg" class="hcb-icon" alt="rss"/> ',
+    said:'said:',
+    prev_page:'<img src="https://www.htmlcommentbox.com/static/images/arrow_left.png" class="hcb-icon" title="previous page" alt="[prev]"/>',
+    next_page:'<img src="https://www.htmlcommentbox.com/static/images/arrow_right.png" class="hcb-icon" title="next page" alt="[next]"/>',
+    showing:'Showing',
+    to:'to',
+    website_label:'website (optional)',
+    email_label:'email',
+    anonymous:'Crow Lover',
+    mod_label:'(mod)',
+    subscribe:'Email Me Replies',
+    add_image:'Add Image',
+    are_you_sure:'Do you want to flag this comment as inappropriate?',
+
+    reply:'Reply',
+    flag:'Flag',
+    like:'Like',
+
+    /* dates */
+    days_ago:'days ago',
+    hours_ago:'hours ago',
+    minutes_ago:'minutes ago',
+    within_the_last_minute:'within the last minute',
+
+    msg_thankyou:'Thank you for commenting!',
+    msg_approval:'NOTE: This comment is not published until approved',
+    msg_approval_required:'Thank you for commenting! Your comment will appear once approved by a moderator.',
+
+    err_bad_html:'Your comment contained bad html.',
+    err_bad_email:'Please enter a valid email address.',
+    err_too_frequent:'You must wait a few seconds between posting comments.',
+    err_comment_empty:'Your comment was not posted because it was empty!',
+    err_denied:'Your comment was not accepted.',
+    err_unknown:'Your comment was blocked for unknown reasons, please report this.',
+    err_spam:'Your comment was detected as spam.',
+    err_blocked:'Your comment was blocked by site policy.',
+
+    /* SETTINGS */
+    MAX_CHARS: 8192,
+    PAGE:'', /* ID of the webpage to show comments for. defaults to the webpage the user is currently visiting. */
+    ON_COMMENT: function(){}, /* Function to call after commenting. */
+    RELATIVE_DATES:true /* show dates in the form "X hours ago." etc. */
+};
+</script>
+    <!-- begin wwww.htmlcommentbox.com -->
+    <div id="HCB_comment_box" style="padding-left: 40%;"><a href="http://www.htmlcommentbox.com">Comment Form</a> is loading comments...</div>
+    <link rel="stylesheet" type="text/css" href="https://www.htmlcommentbox.com/static/skins/bootstrap/twitter-bootstrap.css?v=0" />
+    <script type="text/javascript" id="hcb"> /*<!--*/ if(!window.hcb_user){hcb_user={};} (function(){var s=document.createElement("script"), l=hcb_user.PAGE || (""+window.location).replace(/'/g,"%27"), h="https://www.htmlcommentbox.com";s.setAttribute("type","text/javascript");s.setAttribute("src", h+"/jread?page="+encodeURIComponent(l).replace("+","%2B")+"&mod=%241%24wq1rdBcg%24aI1b6mxkGUB9E87.6Z6xO1"+"&opts=16798&num=10&ts=1770069540813");if (typeof s!="undefined") document.getElementsByTagName("head")[0].appendChild(s);})(); /*-->*/ </script>
+    <!-- end www.htmlcommentbox.com -->
+
+</body>
+</html>
